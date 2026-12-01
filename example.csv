@@ -1,0 +1,5 @@
+time_h,volume_L,biomass_gDW_L,conc:Glucose,added:Glucose,removed:Glucose,conc:Acetate,added:Acetate,removed:Acetate,rate:Oxygen
+0,1.0,1.0,20,0,0,0,0,0,
+1,1.0,1.4,14,0,0,5.04,0,0,-8
+2,1.1,1.7,14.38636,10,0,10.82455,0,0,-8.4
+3,1.05,2.1,5.07386,0,0.40,19.28810,0,0.8,-8.2
