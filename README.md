@@ -1,4 +1,4 @@
-# COBRA exchange calibration
+# COBRA flux fit
 
 This local Python app checks whether a metabolic model can explain measurements from a bioprocess. For one sampling interval, it converts analytical and reactor data into specific rates, applies selected rates to the model, and compares a held-out measurement with the resulting feasible range. You can export a fitted SBML model and a JSON record of the inputs, assumptions, and bound changes.
 
